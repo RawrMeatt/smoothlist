@@ -1,6 +1,10 @@
+// type/todo.ts
 export interface Todo {
   id: string;
   text: string;
   completed: boolean;
-  dueDate?: string; // เพิ่มฟิลด์วันที่ (เป็น Optional เพราะบางงานอาจไม่มีกำหนดส่ง)
+  dueDate?: string;
+  priority: 'low' | 'medium' | 'high'; // เพิ่มระดับความสำคัญ
+  isPinned: boolean;                  // เพิ่มการปักหมุด
+  image?: string;                     // เก็บ Base64 ของรูปภาพ
 }
